@@ -47,7 +47,7 @@
 </div>
 
 <h2>Who we are</h2>
-<p>PDF Express is made by an independent developer (“we”), responsible for the personal data described in this policy. You can reach us at <a href="mailto:support@hdaio.com">support@hdaio.com</a>.</p>
+<p>PDF Express is made by an independent developer (“we”), responsible for the personal data described in this policy. You can reach us at <a href="mailto:support@hdaio.com">support@hdaio.com</a>. The rules for using the app are in the <a href="terms.html">Terms of Use</a>.</p>
 
 <h2>Your documents</h2>
 <p>Opening, reading, commenting, filling in, signing, editing, converting, scanning and recognising text (OCR) all happen on your device. We never receive your documents. Files stay where you keep them: on your device, in iCloud Drive, in another app’s folder or in a cloud service you connected.</p>
@@ -57,12 +57,13 @@
 <p>PDF Express’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. We use access to your Google Drive only to show, open and save the files you choose, and for nothing else.</p>
 
 <h2>iCloud</h2>
-<p>If you use iCloud, PDF Express keeps two things in your own iCloud account (Apple’s key-value storage), so they follow you to your other devices:</p>
+<p>If you use iCloud, PDF Express keeps a few things in your own iCloud account, so they follow you to your other devices:</p>
 <ul>
   <li><strong>Saved signatures</strong>: the signature you drew, and the name and font of your typed signature. You can delete them in Settings ▸ Saved Signatures, and they are deleted on your other devices too.</li>
   <li><strong>Free daily uses</strong>: when you used the free page tools, so the daily limit counts across your devices. It holds dates and random identifiers, nothing about your documents.</li>
+  <li><strong>Your AI balance key</strong>: a random key, kept in your iCloud Keychain, that names your AI balance, so the credits you buy work on all your devices. Our server only ever receives a scrambled form of it (a hash), from which the key can’t be worked out.</li>
 </ul>
-<p>We have no access to your iCloud account; Apple stores this data under its <a href="https://www.apple.com/legal/privacy/">privacy policy</a>.</p>
+<p>Signatures and free daily uses are kept in Apple’s key-value storage. We have no access to your iCloud account; Apple stores this data under its <a href="https://www.apple.com/legal/privacy/">privacy policy</a>.</p>
 
 <h2>The AI assistant</h2>
 <h3>Apple Intelligence</h3>
@@ -70,7 +71,16 @@
 <h3>Express AI and Advanced modes</h3>
 <p>If you choose the Express AI or Advanced mode, PDF Express asks you before it sends a document. Once you agree, the document’s text (in the Advanced mode, the PDF itself) and your questions are sent, encrypted, through our server to Anthropic, which provides the Claude AI models that write the answers. Answers are shown to you and are not kept by us.</p>
 <ul>
-  <li><strong>Our server</strong> passes the request on and does not store your documents, questions or answers. It keeps a random identifier for your copy of the app, how many requests and credits you have left, and the records of your AI purchases, so your balance works on your devices. It checks that requests come from the genuine app (Apple’s App Attest).</li>
+  <li><strong>Our server</strong> passes the request on and does not store your documents, questions or answers. It checks that requests come from the genuine app (Apple’s App Attest) and what you bought, and keeps only what it needs for that and for your balance:
+    <ul>
+      <li>for each installation of the app, the public key Apple’s App Attest made for it;</li>
+      <li>the scrambled form of your AI balance key and the credits you have left;</li>
+      <li>for a Premium + AI subscription, Apple’s transaction number, when it ends, and how many Express AI requests and included credits were used each month;</li>
+      <li>for each AI credit pack, Apple’s transaction number, the pack and the date;</li>
+      <li>for each answer, the date, the mode, its size in tokens (pieces of text), what it cost and the credits charged; never its content.</li>
+    </ul>
+    None of this includes your name, email or Apple Account.</li>
+  <li><strong>Cloudflare</strong> hosts our server, as our processor, under its <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Data Processing Addendum</a>. To deliver the requests it handles your device’s IP address and technical connection data. Our server’s technical logs (requests and errors, without your documents) are kept for at most 7 days. Cloudflare may process data outside the European Economic Area, protected by the European Commission’s Standard Contractual Clauses.</li>
   <li><strong>Anthropic</strong> processes this data on our behalf, as our processor, under its <a href="https://www.anthropic.com/legal/commercial-terms">Commercial Terms</a> and <a href="https://www.anthropic.com/legal/data-processing-addendum">Data Processing Addendum</a>. Anthropic does not use it to train its models. It deletes it within 30 days, except where it must keep it longer to enforce its usage policy (up to 2 years if a request is flagged as violating it) or to comply with the law.</li>
   <li>Anthropic may process data in the United States and other countries outside the European Economic Area, protected by the European Commission’s Standard Contractual Clauses.</li>
 </ul>
@@ -83,7 +93,7 @@
 <p>The camera is used only to scan documents, and the scans are processed on your device. When you add photos, PDF Express receives only the photos you pick.</p>
 
 <h2>Purchases</h2>
-<p>Subscriptions and AI credits are sold and paid through Apple’s App Store; we never see your payment details. The app receives the transaction details Apple provides (which product, when, and whether it is active) to unlock what you bought. For AI credits, our server also receives Apple’s notices of renewals, cancellations and refunds.</p>
+<p>Subscriptions and AI credits are sold and paid through Apple’s App Store; we never see your payment details. The app receives the transaction details Apple provides (which product, when, and whether it is active) to unlock what you bought. For the AI features, the app sends these transaction details, as Apple signed them, to our server, which checks them; it also receives Apple’s notices of renewals, cancellations and refunds.</p>
 
 <h2>Other things the app does</h2>
 <ul>
@@ -99,7 +109,7 @@
 </ul>
 
 <h2>How long we keep data</h2>
-<p>Most data stays on your device or in your iCloud account, and you decide when to delete it; deleting the app removes what it keeps on the device. On our server, the identifier, balance and purchase records are kept while you use the AI features and deleted 12 months after the last use, unless the law requires us to keep purchase records longer.</p>
+<p>Most data stays on your device or in your iCloud account, and you decide when to delete it; deleting the app removes what it keeps on the device. On our server, the records of each answer and the monthly counts are deleted after 12 months, and an app installation’s key, a subscription that has ended and a balance with no credits left are deleted 12 months after they were last used. A balance that still has bought credits is kept, so you can use them. When a balance is deleted, the transaction numbers of its credit packs are kept, without the balance, so that a purchase can’t be counted twice, and for as long as the law requires us to keep purchase records.</p>
 
 <h2>Your rights</h2>
 <p>You have the right to access, correct and delete your personal data, to restrict or object to its processing, to data portability, and to withdraw consent. To use them, write to <a href="mailto:support@hdaio.com">support@hdaio.com</a>. As we hold almost no data about you, most of it is in your hands: on your device and in your iCloud account.</p>
@@ -109,7 +119,7 @@
 <p>PDF Express is not directed at children under 13, and we do not knowingly collect their personal data.</p>
 
 <h2>Security</h2>
-<p>Connections use encryption (HTTPS), and sign-in access to cloud services is kept in the device’s keychain.</p>
+<p>Connections use encryption (HTTPS), and sign-in access to cloud services is kept in the device’s keychain. Our server accepts AI requests only from the genuine app, and keeps the key to Anthropic’s service to itself.</p>
 
 <h2>Changes</h2>
 <p>If we change this policy, we will publish the new version here with its date and, for important changes, tell you in the app.</p>
@@ -133,7 +143,7 @@
 </div>
 
 <h2>Quem somos</h2>
-<p>O PDF Express é feito por um programador independente («nós»), responsável pelos dados pessoais descritos nesta política. Pode contactar-nos em <a href="mailto:support@hdaio.com">support@hdaio.com</a>.</p>
+<p>O PDF Express é feito por um programador independente («nós»), responsável pelos dados pessoais descritos nesta política. Pode contactar-nos em <a href="mailto:support@hdaio.com">support@hdaio.com</a>. As regras de utilização da app estão nos <a href="terms.html#pt">Termos de utilização</a>.</p>
 
 <h2>Os seus documentos</h2>
 <p>Abrir, ler, comentar, preencher, assinar, editar, converter, digitalizar e reconhecer texto (OCR) acontece tudo no seu aparelho. Nunca recebemos os seus documentos. Os ficheiros ficam onde os guarda: no aparelho, no iCloud Drive, na pasta de outra app ou num serviço de nuvem que ligou.</p>
@@ -143,12 +153,13 @@
 <p>O uso e a transferência de informação recebida das APIs da Google pelo PDF Express cumprem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, incluindo os requisitos de Uso Limitado. Usamos o acesso ao seu Google Drive apenas para mostrar, abrir e guardar os ficheiros que escolhe, e para mais nada.</p>
 
 <h2>iCloud</h2>
-<p>Se usa o iCloud, o PDF Express guarda duas coisas na sua própria conta iCloud (o armazenamento chave-valor da Apple), para que o acompanhem nos seus outros aparelhos:</p>
+<p>Se usa o iCloud, o PDF Express guarda algumas coisas na sua própria conta iCloud, para que o acompanhem nos seus outros aparelhos:</p>
 <ul>
   <li><strong>Assinaturas guardadas</strong>: a assinatura que desenhou, e o nome e o tipo de letra da assinatura escrita. Pode apagá-las em Definições ▸ Assinaturas guardadas, e são apagadas também nos outros aparelhos.</li>
   <li><strong>Utilizações grátis do dia</strong>: quando usou as ferramentas de páginas grátis, para que o limite diário conte em todos os aparelhos. Guarda datas e identificadores aleatórios, nada sobre os seus documentos.</li>
+  <li><strong>A chave do seu saldo de IA</strong>: uma chave aleatória, guardada no seu Porta-chaves iCloud, que identifica o seu saldo de IA, para que os créditos que compra funcionem em todos os seus aparelhos. O nosso servidor só recebe uma forma baralhada dela (um hash), a partir da qual não é possível obter a chave.</li>
 </ul>
-<p>Não temos acesso à sua conta iCloud; a Apple guarda estes dados segundo a sua <a href="https://www.apple.com/pt/legal/privacy/">política de privacidade</a>.</p>
+<p>As assinaturas e as utilizações grátis ficam no armazenamento chave-valor da Apple. Não temos acesso à sua conta iCloud; a Apple guarda estes dados segundo a sua <a href="https://www.apple.com/pt/legal/privacy/">política de privacidade</a>.</p>
 
 <h2>O assistente de IA</h2>
 <h3>Apple Intelligence</h3>
@@ -156,7 +167,16 @@
 <h3>Modos Express IA e Avançado</h3>
 <p>Se escolher o modo Express IA ou o Avançado, o PDF Express pergunta-lhe antes de enviar um documento. Depois de aceitar, o texto do documento (no modo Avançado, o próprio PDF) e as suas perguntas são enviados, cifrados, através do nosso servidor para a Anthropic, que fornece os modelos de IA Claude que escrevem as respostas. As respostas são-lhe mostradas e não as guardamos.</p>
 <ul>
-  <li><strong>O nosso servidor</strong> encaminha o pedido e não guarda os seus documentos, perguntas nem respostas. Guarda um identificador aleatório da sua cópia da app, quantos pedidos e créditos lhe restam e os registos das suas compras de IA, para que o saldo funcione nos seus aparelhos. Verifica que os pedidos vêm da app verdadeira (App Attest da Apple).</li>
+  <li><strong>O nosso servidor</strong> encaminha o pedido e não guarda os seus documentos, perguntas nem respostas. Verifica que os pedidos vêm da app verdadeira (App Attest da Apple) e o que comprou, e guarda apenas o que precisa para isso e para o seu saldo:
+    <ul>
+      <li>para cada instalação da app, a chave pública que o App Attest da Apple criou para ela;</li>
+      <li>a forma baralhada da chave do seu saldo de IA e os créditos que lhe restam;</li>
+      <li>para uma assinatura Premium + IA, o número da transação da Apple, quando termina, e quantos pedidos Express IA e créditos incluídos foram usados em cada mês;</li>
+      <li>para cada pacote de créditos de IA, o número da transação da Apple, o pacote e a data;</li>
+      <li>para cada resposta, a data, o modo, o tamanho em tokens (pedaços de texto), quanto custou e os créditos cobrados; nunca o seu conteúdo.</li>
+    </ul>
+    Nada disto inclui o seu nome, email ou Conta Apple.</li>
+  <li><strong>A Cloudflare</strong> aloja o nosso servidor, como subcontratante, segundo o seu <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Acordo de Tratamento de Dados</a>. Para entregar os pedidos, trata o endereço IP do aparelho e dados técnicos da ligação. Os registos técnicos do nosso servidor (pedidos e erros, sem os seus documentos) são guardados no máximo 7 dias. A Cloudflare pode tratar dados fora do Espaço Económico Europeu, protegidos pelas Cláusulas Contratuais-Tipo da Comissão Europeia.</li>
   <li><strong>A Anthropic</strong> trata estes dados por nossa conta, como subcontratante, segundo os seus <a href="https://www.anthropic.com/legal/commercial-terms">Termos Comerciais</a> e o seu <a href="https://www.anthropic.com/legal/data-processing-addendum">Acordo de Tratamento de Dados</a>. A Anthropic não os usa para treinar os seus modelos. Apaga-os no prazo de 30 dias, exceto quando os tem de guardar mais tempo para fazer cumprir a sua política de utilização (até 2 anos, se um pedido for assinalado como violando-a) ou para cumprir a lei.</li>
   <li>A Anthropic pode tratar dados nos Estados Unidos e noutros países fora do Espaço Económico Europeu, protegidos pelas Cláusulas Contratuais-Tipo da Comissão Europeia.</li>
 </ul>
@@ -169,7 +189,7 @@
 <p>A câmara serve apenas para digitalizar documentos, e as digitalizações são tratadas no aparelho. Quando acrescenta fotografias, o PDF Express recebe apenas as que escolhe.</p>
 
 <h2>Compras</h2>
-<p>As assinaturas e os créditos de IA são vendidos e pagos pela App Store da Apple; nunca vemos os seus dados de pagamento. A app recebe os dados da transação que a Apple fornece (que produto, quando, e se está ativo) para desbloquear o que comprou. Para os créditos de IA, o nosso servidor recebe também os avisos da Apple sobre renovações, cancelamentos e reembolsos.</p>
+<p>As assinaturas e os créditos de IA são vendidos e pagos pela App Store da Apple; nunca vemos os seus dados de pagamento. A app recebe os dados da transação que a Apple fornece (que produto, quando, e se está ativo) para desbloquear o que comprou. Para as funcionalidades de IA, a app envia estes dados da transação, tal como a Apple os assinou, ao nosso servidor, que os verifica; este recebe também os avisos da Apple sobre renovações, cancelamentos e reembolsos.</p>
 
 <h2>Outras coisas que a app faz</h2>
 <ul>
@@ -185,7 +205,7 @@
 </ul>
 
 <h2>Durante quanto tempo guardamos dados</h2>
-<p>A maior parte dos dados fica no seu aparelho ou na sua conta iCloud, e é o próprio que decide quando os apagar; apagar a app remove o que ela guarda no aparelho. No nosso servidor, o identificador, o saldo e os registos de compras são guardados enquanto usar as funcionalidades de IA e apagados 12 meses depois da última utilização, salvo se a lei nos obrigar a guardar os registos de compras durante mais tempo.</p>
+<p>A maior parte dos dados fica no seu aparelho ou na sua conta iCloud, e é o próprio que decide quando os apagar; apagar a app remove o que ela guarda no aparelho. No nosso servidor, os registos de cada resposta e as contagens mensais são apagados ao fim de 12 meses, e a chave de uma instalação da app, uma assinatura que terminou e um saldo sem créditos são apagados 12 meses depois da última utilização. Um saldo que ainda tenha créditos comprados é guardado, para que os possa usar. Quando um saldo é apagado, os números de transação dos seus pacotes de créditos ficam guardados, sem o saldo, para que uma compra não seja contada duas vezes, e pelo tempo que a lei nos obrigue a guardar os registos de compras.</p>
 
 <h2>Os seus direitos</h2>
 <p>Tem o direito de aceder, corrigir e apagar os seus dados pessoais, de limitar ou se opor ao seu tratamento, à portabilidade dos dados e de retirar o consentimento. Para os exercer, escreva para <a href="mailto:support@hdaio.com">support@hdaio.com</a>. Como guardamos muito poucos dados sobre si, a maior parte está nas suas mãos: no seu aparelho e na sua conta iCloud.</p>
@@ -195,7 +215,7 @@
 <p>O PDF Express não se destina a crianças com menos de 13 anos, e não recolhemos intencionalmente os seus dados pessoais.</p>
 
 <h2>Segurança</h2>
-<p>As ligações são cifradas (HTTPS), e o acesso aos serviços de nuvem fica guardado no porta-chaves do aparelho.</p>
+<p>As ligações são cifradas (HTTPS), e o acesso aos serviços de nuvem fica guardado no porta-chaves do aparelho. O nosso servidor só aceita pedidos de IA da app verdadeira, e guarda só para si a chave do serviço da Anthropic.</p>
 
 <h2>Alterações</h2>
 <p>Se alterarmos esta política, publicamos aqui a nova versão com a data e, nas alterações importantes, avisamos na app.</p>
