@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PDF Express: editor de PDF com IA e scanner para iPhone e iPad</title>
+<meta name="description" content="Pergunte à IA sobre qualquer PDF, peça um resumo ou diga o que quer mudar. Digitalize, preencha, assine, edite e converta no iPhone e no iPad, sem conta.">
+<link rel="canonical" href="https://getpdfexpress.com/pt/">
+<link rel="alternate" hreflang="en" href="https://getpdfexpress.com/">
+<link rel="alternate" hreflang="pt" href="https://getpdfexpress.com/pt/">
+<link rel="alternate" hreflang="x-default" href="https://getpdfexpress.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PDF Express">
+<meta property="og:title" content="PDF Express: editor de PDF com IA e scanner para iPhone e iPad">
+<meta property="og:description" content="Pergunte à IA sobre qualquer PDF, peça um resumo ou diga o que quer mudar. Digitalize, preencha, assine, edite e converta no iPhone e no iPad, sem conta.">
+<meta property="og:url" content="https://getpdfexpress.com/pt/">
+<meta property="og:image" content="https://getpdfexpress.com/assets/og-pt.jpg">
+<meta property="og:locale" content="pt_PT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ee3f74">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/RobotoSlab-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:"Roboto Slab";font-weight:800;font-display:swap;src:url("../assets/RobotoSlab-ExtraBold.ttf") format("truetype")}
+/* A light page; the brand's ground only in the panel around the title and the phones. */
+:root{--bg:#f7f3f8;--fg:#211a27;--muted:#6f6676;--line:#e6dfe9;--chip:#fff;--chip-fg:#2a2230;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#121014;--fg:#f4eff6;--muted:#a79fae;--line:#2c2630;color-scheme:dark}}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;display:flex;flex-direction:column;min-height:100vh;background:var(--bg);color:var(--fg);font:18px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+header .wrap{display:flex;align-items:center;padding-top:max(18px,env(safe-area-inset-top));padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--fg);text-decoration:none;font-weight:700;font-size:20px}
+.brand img{width:40px;height:40px;border-radius:10px;box-shadow:0 4px 14px rgba(60,0,30,.18)}
+.lang{margin-left:auto;color:var(--fg);text-decoration:none;font-weight:600;font-size:15px;border:1.5px solid var(--line);border-radius:999px;padding:4px 12px}
+main{flex:1;display:flex;align-items:center}
+.panel{position:relative;width:100%;color:#1b1020;background:#ee3f74 url("../assets/bg.jpg") center/cover;border-radius:36px;overflow:hidden;box-shadow:0 30px 80px rgba(150,30,90,.22)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center;padding:56px 64px 0}
+.hero > div{padding-bottom:56px}
+.eyebrow{font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
+h1{font-family:"Roboto Slab",Georgia,serif;font-weight:800;line-height:1.05;font-size:clamp(46px,6.4vw,88px);margin:14px 0 22px;color:#fff;text-shadow:0 6px 30px rgba(80,0,40,.25);text-wrap:balance}
+.lead{font-size:clamp(18px,1.7vw,21px);font-weight:500;max-width:32ch;margin:0 0 28px}
+.get{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.get .badge img{height:56px;width:auto}
+.get .soon{font-weight:700;color:#fff;background:#1b1020;border-radius:12px;padding:12px 18px}
+.get small{font-size:16px;font-weight:600;line-height:1.5}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{display:flex;align-items:center;gap:8px;background:var(--chip);color:var(--chip-fg);border-radius:999px;padding:7px 14px 7px 10px;font-weight:650;font-size:15px;box-shadow:0 6px 18px rgba(90,10,50,.18)}
+.chip img{width:22px;height:22px}
+/* The phones, higher than the text's middle. */
+.art{align-self:center;justify-self:center;max-width:500px;width:100%;margin:-30px 0 70px}
+footer{color:var(--muted);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;padding-top:22px;padding-bottom:max(22px,env(safe-area-inset-bottom))}
+footer a{color:var(--muted)}
+@media (max-width:860px){
+  .panel{border-radius:28px}
+  .hero{grid-template-columns:1fr;text-align:center;padding:40px 22px 0}
+  .hero > div{padding-bottom:8px}
+  .lead{margin-left:auto;margin-right:auto}
+  .get,.chips{justify-content:center}
+  .art{max-width:360px;margin:8px auto 24px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="./"><img src="../assets/icon.png" alt="" width="40" height="40">PDF Express</a>
+  <a class="lang" href="../" hreflang="en">English</a>
+</div></header>
+<main><div class="wrap"><section class="panel"><div class="hero">
+  <div>
+    <div class="eyebrow">A app de PDF para iPhone e iPad</div>
+    <h1>Peça.<br>A IA faz.</h1>
+    <p class="lead">Pergunte sobre qualquer PDF, peça um resumo ou diga o que quer mudar. E digitalize, assine, edite e converta no iPhone e no iPad.</p>
+    <div class="get"><span class="soon">Brevemente na App Store</span><small>Grátis · Compras na app<br>Sem conta · Os ficheiros ficam no seu aparelho</small></div>
+    <div class="chips"><span class="chip"><img src="../assets/tools/file-pen-line.png" alt="" width="22" height="22">Editar</span><span class="chip"><img src="../assets/tools/pen-line.png" alt="" width="22" height="22">Assinar</span><span class="chip"><img src="../assets/tools/scan-text.png" alt="" width="22" height="22">Digitalizar</span><span class="chip"><img src="../assets/tools/file-output.png" alt="" width="22" height="22">Converter</span><span class="chip"><img src="../assets/tools/languages.png" alt="" width="22" height="22">Traduzir</span><span class="chip"><img src="../assets/tools/file-down.png" alt="" width="22" height="22">Comprimir</span><span class="chip"><img src="../assets/tools/files.png" alt="" width="22" height="22">Combinar</span><span class="chip"><img src="../assets/tools/file-search.png" alt="" width="22" height="22">Pesquisar</span></div>
+  </div>
+  <img class="art" src="../assets/hero-pt-PT.webp" alt="PDF Express no iPhone: com o pedido de destacar os prazos, a IA destaca as três datas do relatório." width="1222" height="1400" fetchpriority="high">
+</div></section></div></main>
+<footer><div class="wrap">
+  <span>© 2026 hdaio</span>
+  <a href="../privacy.html#pt">Política de privacidade</a>
+  <a href="../terms.html#pt">Termos de utilização</a>
+  <a href="mailto:support@getpdfexpress.com">support@getpdfexpress.com</a>
+</div></footer>
+</body>
+</html>
